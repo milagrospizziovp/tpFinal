@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>El asesinato en el callejón del faro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+</head>
+
+<body id="inicio">
+    <main>
+        <header>
+            <div class="container">
+                <h1>El asesinato en el callejón del faro.</h1>
+            </div>
+        </header>
+
+        <nav class="navbar sm:navbar-expand bg-1 fg-2">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#inicio">Explorar</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Secciones</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body">
+                        <div class="nav nav-pills navbar-nav">
+                            <a class="nav-link" href="#introduccion">Introducción</a>
+                            <a class="nav-link" href="#acerca-del-proyecto">Acerca del proyecto</a>
+                            <a class="nav-link" href="#aventura-grafica">Aventura gráfica</a>
+                            <a class="nav-link" href="#integrantes">Integrantes</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+
+       
+        <section id="introduccion">
+            <article>
+                <h3>Introducción</h3>
+                <figure class="intro-banner">
+                    <img src="img/fondo_ciudad.jpg" class="intro-img"
+                        alt="Vista nocturna del faro, el puerto y los callejones bajo tormenta">
+                    <figcaption class="intro-caption">
+                        Noche de tormenta en el puerto y los callejones donde comienza el caso.
+                    </figcaption>
+                </figure>
+                <p>"El Asesinato del Callejón del Faro" transcurre en una noche de tormenta. Lucas, un joven que
+                    trabajaba en un almacén para pagar sus estudios, se quedó sin empleo cuando el dueño vendió el
+                    local. Desesperado por el dinero, empezó a ayudar a Yahir, un barman de una discoteca del puerto, a
+                    vender droga, y se lo ocultó a su novio, Eric Benjamin. Durante seis meses anotó todo en su diario
+                    íntimo y lo guardó en una caja fuerte.</p>
+                <p>Cuando Yahir quiso dejar el negocio para conseguir un trabajo legal, Lucas se enojó e intentó que se
+                    quedara. La discusión terminó en pelea y Yahir le disparó. Después tiró el arma a la basura y volvió
+                    a la barra como si nada.</p>
+                <p>Eric, destrozado, contrata al detective Márquez, recomendado por su amiga. Márquez tiene que
+                    decidir entre seguir la pista de una nota codificada del diario o interrogar a Yahir, la última
+                    persona que vio a la víctima.</p>
+            </article>
+            <aside>
+                <a class="volver-inicio" href="#inicio">VOLVER A INICIO</a>
+            </aside>
+        </section>
+
+      
+        <section id="acerca-del-proyecto">
+            <article>
+                <h3>Acerca del proyecto</h3>
+                <div class="accordion">
+                   
+                    <details class="accordion-item" name="accordionExample" open>
+                        <summary class="accordion-header">
+                            <strong>Primera etapa</strong>
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            Para este trabajo dimos el salto a p5.js, que usa JavaScript y corre directamente en el
+                            navegador. Esto tiene dos ventajas: el proyecto se puede publicar como una página web, y se
+                            puede compartir con un simple link.
+                            La lógica de programación es muy parecida (setup() y draw() siguen existiendo, y las
+                            funciones de dibujo son casi las mismas), pero cambió la sintaxis: se declaran variables con
+                            let, las funciones con function, y los archivos (imágenes y sonidos) se cargan en preload()
+                            para que estén listos antes de que empiece el juego.
+                        </div>
+                    </details>
+                   
+                    <details class="accordion-item" name="accordionExample">
+                        <summary class="accordion-header">
+                            <strong>Segunda etapa</strong>
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            En nuestra comisión se acordó con el docente trabajar el género policial/thriller/detective.
+                            Elegimos una historia de investigación ambientada de noche, con lluvia y un clima de
+                            suspenso, titulada "El asesinato en el callejón del faro". El jugador acompaña a un
+                            detective que va investigando distintos escenarios y, según las decisiones que toma, la
+                            historia se ramifica y llega a distintos finales. Esa estética nocturna guió también la
+                            elección de las imágenes, los colores y, más adelante, los sonidos.
+                            Antes de programar, armamos un flowchart (diagrama de flujo) con todo el recorrido del
+                            relato. Ahí definimos cada pantalla, qué decisiones tiene el jugador en cada una, hacia
+                            dónde lleva cada opción y cuáles son los finales.
+                            <div class="contenedor-cards">
+                                <div class="card" style="width: 18rem;">
+                                    <div class="card-body">
+                                        <img src="img/flowchart.png" class="card-img card-img--diagrama"
+                                            alt="Esquema del flowchart de la historia">
+                                        <h5 class="mt-2 mb-0">Flowchart</h5>
+                                        <p class="card-text fg-2">Esquema del flujo de la historia</p>
+                                    </div>
+                                </div>
+                                <div class="card" style="width: 18rem;">
+                                    <div class="card-body">
+                                        <img src="img/moodboard.png" class="card-img card-img--diagrama"
+                                            alt="Moodboard de estética y ambiente">
+                                        <h5 class="mt-2 mb-0">Moodboard</h5>
+                                        <p class="card-text fg-2">Exploración de la estética y el ambiente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+                    
+                    <details class="accordion-item" name="accordionExample">
+                        <summary class="accordion-header">
+                            <strong>Tercera etapa</strong>
+                            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 5 6 6 6-6" />
+                            </svg>
+                        </summary>
+                        <div class="accordion-body">
+                            La última etapa del TP Final consistía en diseñar e implementar un sitio web (el cual estas
+                            viendo) que presentara nuestro proyecto y diera acceso a la aventura gráfica que
+                            desarrollamos en p5.js. En cuanto al contenido, este sitio incluye información sobre la
+                            temática, el proceso de producción y los integrantes del equipo, además de un acceso directo
+                            al juego y un resumen de su historia. En cuanto al diseño, se buscó mantener la estética y
+                            el ambiente de la aventura gráfica, utilizando colores oscuros y elementos visuales que
+                            evocan el misterio y el suspenso.
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <aside>
+                <a class="volver-inicio" href="#inicio">VOLVER A INICIO</a>
+            </aside>
+        </section>
+
+       
+        <section id="aventura-grafica">
+            <article>
+                <h3>Aventura gráfica</h3>
+                <p>A continuación se presenta la aventura gráfica jugable, donde los jugadores podrán sumergirse en la
+                    historia y tomar decisiones que afectarán el desarrollo de la trama.
+                </p>
+                <button type="button" class="btn-outline theme-primary">Jugar</button>
+                <button type="button" class="btn-outline theme-accent">Jugar</button>
+                <button type="button" class="btn-outline theme-success">Jugar</button>
+            </article>
+            <aside>
+                <a class="volver-inicio" href="#inicio">VOLVER A INICIO</a>
+            </aside>
+        </section>
+
+        
+        <section id="integrantes">
+            <article>
+                <h3>Integrantes</h3>
+                <div class="contenedor-cards">
+                    <div class="card" style="width: 18rem;">
+                        <div class="card-body">
+                            <img src="..." class="card-img" alt="Milagros Ana Sofia Pizzio">
+                            <h5 class="mt-2 mb-0">Milagros Ana Sofia Pizzio</h5>
+                        </div>
+                    </div>
+                    <div class="card" style="width: 18rem;">
+                        <div class="card-body">
+                            <img src="..." class="card-img" alt="Julian Rodriguez Diaz">
+                            <h5 class="mt-2 mb-0">Julian Rodriguez Diaz</h5>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <aside>
+                <a class="volver-inicio" href="#inicio">VOLVER A INICIO</a>
+            </aside>
+        </section>
+
+   
+        <footer class="text-center">
+            <p>&copy; 2026 El asesinato en el callejón del faro - Programacion para medios interactivos orientado a
+                tecnologias web - Comisión 2 - Turno Mañana</p>
+        </footer>
+    </main>
+</body>
+
+</html>

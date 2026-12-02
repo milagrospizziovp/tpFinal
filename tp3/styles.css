@@ -1,0 +1,183 @@
+:root {
+    --bg-noche: #0d1721;
+    --bg-superficie: #152433;
+    --borde-puerto: #284154;
+    --texto-principal: #e6eef5;
+    --texto-secundario: #9cb0c2;
+    --faro-cian: #38bdf8;
+    --faro-azul: #0284c7;
+    --cielo-tormenta: #4c3f6b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-noche);
+    color: var(--texto-principal);
+    margin: 0;
+}
+
+body main header {
+    background:
+        linear-gradient(180deg, rgba(13, 23, 33, 0.55) 0%, rgba(13, 23, 33, 0.92) 100%),
+        url("img/fondo_ciudad.jpg") center / cover no-repeat;
+    padding: 3rem 1.5rem 2rem;
+    border-bottom: 1px solid var(--borde-puerto);
+}
+
+body main nav.navbar {
+    background-color: var(--bg-superficie);
+    border-bottom: 1px solid var(--borde-puerto);
+    padding: 0.6rem 1.5rem;
+}
+
+body main nav.navbar .navbar-nav .nav-link,
+body main nav.navbar .navbar-nav .nav-link.active,
+body main nav.navbar .navbar-brand {
+    background-color: transparent;
+    background-image: none;
+    color: var(--texto-principal);
+    border-radius: 6px;
+    padding: 0.45rem 0.85rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body main nav.navbar .navbar-nav .nav-link:hover,
+body main nav.navbar .navbar-nav .nav-link:focus-visible,
+body main nav.navbar .navbar-brand:hover,
+body main nav.navbar .navbar-brand:focus-visible {
+    background-color: var(--faro-azul);
+    color: #ffffff;
+}
+
+body main section {
+    padding: 2.25rem 1.5rem;
+    border-bottom: 1px solid rgba(40, 65, 84, 0.5);
+}
+
+body main section h3 {
+    margin-bottom: 1rem;
+    color: var(--texto-principal);
+}
+
+body main #introduccion .intro-banner {
+    margin: 0 0 1.35rem;
+    border: 1px solid var(--borde-puerto);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: var(--bg-superficie);
+    max-width: 780px;
+}
+
+body main #introduccion .intro-img {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+}
+
+body main #introduccion .intro-caption {
+    padding: 0.6rem 0.95rem;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    border-top: 1px solid var(--borde-puerto);
+}
+
+body main #introduccion article p {
+    max-width: 76ch;
+    line-height: 1.65;
+    margin-bottom: 0.9rem;
+}
+
+body main #introduccion article p:last-of-type {
+    padding-left: 0.9rem;
+    border-left: 3px solid var(--faro-cian);
+    color: var(--texto-principal);
+}
+
+body main .accordion-item {
+    background-color: var(--bg-superficie);
+    border: 1px solid var(--borde-puerto);
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+body main .accordion-header {
+    padding: 0.9rem 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body main .accordion-body {
+    padding: 0 1.1rem 1.1rem;
+    color: var(--texto-principal);
+}
+
+body main .accordion-icon {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+}
+
+body main .contenedor-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+body main .card {
+    background-color: var(--bg-superficie);
+    border: 1px solid var(--borde-puerto);
+    color: var(--texto-principal);
+    margin-top: 0.5rem;
+}
+
+body main .card .card-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+body main .card .card-img--diagrama {
+    object-fit: contain;
+    background-color: #dce5ed;
+    padding: 0.35rem;
+}
+
+body main #aventura-grafica button[type="button"] {
+    margin-right: 0.5rem;
+    margin-top: 0.5rem;
+    border-radius: 6px;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+body main #aventura-grafica button[type="button"]:hover,
+body main #aventura-grafica button[type="button"]:focus-visible {
+    transform: translateY(-1px);
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+
+body main section aside .volver-inicio {
+    display: inline-block;
+    margin-top: 1.25rem;
+    color: var(--texto-secundario);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+body main section aside .volver-inicio:hover,
+body main section aside .volver-inicio:focus-visible {
+    color: var(--faro-cian);
+}
+
+body main footer {
+    color: var(--texto-secundario);
+    padding: 2rem 1rem;
+}
