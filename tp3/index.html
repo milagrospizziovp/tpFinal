@@ -50,7 +50,6 @@
             </div>
         </nav>
 
-
         <section id="introduccion">
             <article>
                 <h3>Introducción</h3>
@@ -78,12 +77,10 @@
             </aside>
         </section>
 
-
         <section id="acerca-del-proyecto">
             <article>
                 <h3>Acerca del proyecto</h3>
                 <div class="accordion">
-
                     <details class="accordion-item" name="accordionExample" open>
                         <summary class="accordion-header">
                             <strong>Primera etapa</strong>
@@ -126,7 +123,7 @@
                                     <div class="card-body">
                                         <img src="img/flowchart.png" class="card-img card-img--diagrama"
                                             alt="Esquema del flowchart de la historia">
-                                        <h5 class="mt-2 mb-0"> <strong>Flowchart</strong></h5>
+                                        <h5 class="mt-2 mb-0"><strong>Flowchart</strong></h5>
                                         <p class="card-text fg-2">Esquema del flujo de la historia</p>
                                     </div>
                                 </div>
@@ -134,7 +131,7 @@
                                     <div class="card-body">
                                         <img src="img/moodboard.png" class="card-img card-img--diagrama"
                                             alt="Moodboard de estética y ambiente">
-                                        <h5 class="mt-2 mb-0"> <strong>Moodboard</strong></h5>
+                                        <h5 class="mt-2 mb-0"><strong>Moodboard</strong></h5>
                                         <p class="card-text fg-2">Exploración de la estética y el ambiente</p>
                                     </div>
                                 </div>
@@ -167,20 +164,19 @@
             </aside>
         </section>
 
-
         <section id="aventura-grafica">
             <article>
                 <h3>Aventura gráfica</h3>
                 <p>A continuación se presenta la aventura gráfica jugable, donde los jugadores podrán sumergirse en la
                     historia y tomar decisiones que afectarán el desarrollo de la trama.
                 </p>
-                <button type="button" class="btn-outline theme-success" data-sketch="nombre/index.html">Jugar</button>
+                <button type="button" class="btn-outline theme-success"
+                    data-sketch="tpfinalparte2/index.html">Jugar</button>
             </article>
             <aside>
                 <a class="volver-inicio" href="#inicio">VOLVER A INICIO</a>
             </aside>
         </section>
-
 
         <section id="integrantes">
             <article>
@@ -188,13 +184,15 @@
                 <div class="contenedor-cards">
                     <div class="card" style="width: 18rem;">
                         <div class="card-body">
-                            <img src="..." class="card-img" alt="Milagros Ana Sofia Pizzio">
+                            <img src="img/milagros.jpg" class="card-img card-img--retrato"
+                                alt="Milagros Ana Sofia Pizzio">
                             <h5 class="mt-2 mb-0">Milagros Ana Sofia Pizzio</h5>
                         </div>
                     </div>
                     <div class="card" style="width: 18rem;">
                         <div class="card-body">
-                            <img src="..." class="card-img" alt="Julian Rodriguez Diaz">
+                            <img src="img/julian.jpg" class="card-img card-img--retrato"
+                                alt="Julian Rodriguez Diaz">
                             <h5 class="mt-2 mb-0">Julian Rodriguez Diaz</h5>
                         </div>
                     </div>
@@ -205,12 +203,24 @@
             </aside>
         </section>
 
-
         <footer class="text-center">
             <p>&copy; 2026 El asesinato en el callejón del faro - Programacion para medios interactivos orientado a
                 tecnologias web - Comisión 2 - Turno Mañana</p>
         </footer>
     </main>
+
+    <script>
+        const btnJugar = document.querySelector('#aventura-grafica button[data-sketch]');
+
+        if (btnJugar) {
+            btnJugar.addEventListener('click', () => {
+                const ruta = btnJugar.dataset.sketch;
+                if (ruta) {
+                    window.open(ruta, '_blank', 'noopener,noreferrer');
+                }
+            });
+        }
+    </script>
 </body>
 
 </html>
